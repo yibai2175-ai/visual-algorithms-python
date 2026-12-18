@@ -14,7 +14,7 @@ Pure-Python **computer graphics**, **signal processing**, **camera physics**, an
 ## Live Interactive Lab & Engineering Deep Dive
 
 - **Try the 8×8 2D Cosine Basis Explorer live in your browser:** Scrub $k = 1 \rightarrow 64$ zig-zag basis waves at 60fps, toggle **Dark Cinema ↔ Lecture Paper**, and export free 1080p PNG frames inside the **[Interactive Browser Lab (`/lab`)](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab)**.
-- **Read the First-Principles Engineering Guide:** [`docs/guides/04_jpeg_64_dct_and_visual_algorithms_from_scratch_in_numpy.md`](docs/guides/04_jpeg_64_dct_and_visual_algorithms_from_scratch_in_numpy.md) — covers exact Type-II DCT matrix orthogonality, RANDU Marsaglia hyperplanes & 2D FFT spectral spikes (`> 10^17` vs `13.3` on `PCG64`), and 180° cinema shutter $\operatorname{sinc}$ motion-blur attenuation (`2/π ≈ 0.6366`).
+- **Read the First-Principles Engineering Guide:** [`docs/guides/04_jpeg_64_dct_and_visual_algorithms_from_scratch_in_numpy.md`](docs/guides/04_jpeg_64_dct_and_visual_algorithms_from_scratch_in_numpy.md) · **[Read on Dev.to](https://dev.to/yibai2175/jpeg-64-wave-2d-dct-prng-spectral-artifacts-and-180-degree-shutter-motion-blur-from-scratch-in-41om)** — covers exact Type-II DCT matrix orthogonality, RANDU Marsaglia hyperplanes & 2D FFT spectral spikes (`> 10^17` vs `13.3` on `PCG64`), and 180° cinema shutter $\operatorname{sinc}$ motion-blur attenuation (`2/π ≈ 0.6366`).
 
 ---
 
@@ -55,7 +55,9 @@ Watch the full **16s 1080p Visual Algorithms Reel** on the **[Live Showcase](htt
 
 ## Companion Repositories & Portals
 
-- **Physics & Math Animations + SymPy Audits:** [`yibai2175-ai/python-stem-physics-animations`](https://github.com/yibai2175-ai/python-stem-physics-animations)
+- **Physics & Math Animations + SymPy Audits:** [`yibai2175-ai/python-stem-physics-animations`](https://github.com/yibai2175-ai/python-stem-physics-animations) · [Zero-TeXLive Animation Guide (Dev.to)](https://dev.to/yibai2175/broadcast-grade-physics-animations-in-pure-python-without-texlive-bloom-computer-modern-32p7) · [SymPy Audit Guide (Dev.to)](https://dev.to/yibai2175/catching-llm-physics-hallucinations-with-sympy-symbolic-residuals-and-deterministic-latex-linting-3oaa)
+- **ActionBridge MCP Linter & OAuth 2.1 Migration:** [`yibai2175-ai/actionbridge-mcp`](https://github.com/yibai2175-ai/actionbridge-mcp) · [OAuth 2.1 MCP Guide (Dev.to)](https://dev.to/yibai2175/migrating-retired-custom-gpts-and-gemini-gems-to-oauth-21-remote-mcp-servers-and-byok-portals-2oc5)
+- **All Engineering Deep-Dives on Dev.to:** https://dev.to/yibai2175
 - **Interactive 60fps Sandbox & LaTeX Drift Linter:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
 - **1080p Production Reels:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase
 - **Self-Serve Order Claim & Custom Brief Portal:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim
