@@ -2,26 +2,45 @@
 
 Pure-Python **computer graphics**, **signal processing**, **camera physics**, **optimization landscapes**, and **quantum wave** visualizers by **Yibai Studio** (`NumPy`, `Matplotlib`, `Pillow`, `FFmpeg`) — **zero SciPy / zero TeXLive / zero Manim installation required**.
 
-- **Interactive 10-Model Browser Lab (60fps + LaTeX Drift Linter):** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
-- **Direct Deep Links:** [`/lab?model=dct`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=dct) · [`/lab?model=saddle`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=saddle) · [`/lab?model=hofstadter`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=hofstadter) · [`/lab?model=ecc`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=ecc) · [`/lab?model=mohr`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=mohr)
+- **Interactive 16-Model Browser Lab (`v4.5`, 60fps + LaTeX Drift Linter):** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
+- **Direct Deep Links:** [`/lab?model=fourier_epicycles`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=fourier_epicycles) · [`/lab?model=wave_interference`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=wave_interference) · [`/lab?model=black_hole_lensing`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=black_hole_lensing) · [`/lab?model=coupled_oscillators`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=coupled_oscillators) · [`/lab?model=dct`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=dct) · [`/lab?model=saddle`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=saddle)
 - **1080p Broadcast Video Showcase:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase
 - **Instant Order Claim & Custom Brief Portal:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim
 - **Contact & Custom Commissions:** `yibai2175@gmail.com` (**Yibai Studio**)
+- **Ecosystem:** **Pack 03 `v2.0` (7 scenes, `ALGO14`)** · **16-model `/lab v4.5`** · **Free Starter `v3.0`** · **Mega-Bundle `v4.0` (`BUNDLE45`)** · **10 MIT repos**
 
 ![JPEG 64-Wave 2D DCT Preview](assets/jpeg_64_dct_preview.gif)
 
 ---
 
-## Live Interactive Lab & Engineering Deep Dives
+## Live Interactive Lab (`v4.5`) & Engineering Deep Dives
 
-- **Try the Interactive 10-Model Browser Lab (`/lab`):** Scrub the **8×8 2D Cosine Basis**, explore **Neural Saddle Point Escape**, toggle **Dark Cinema ↔ Lecture Paper**, and export free 1080p PNG frames at **[actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab)**.
+- **Try the Interactive 16-Model Browser Lab (`/lab v4.5`):** Scrub **Fourier Epicycles**, **Double-Slit Wave Interference**, **8×8 2D Cosine Basis**, **Neural Saddle Point Escape**, **Schwarzschild Lensing**, and **Coupled Oscillators** — toggle **Dark Cinema ↔ Lecture Paper** and export free 1080p PNG frames at **[actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab)**.
 - **Article #4 — 2D DCT, PRNG Artifacts & 180° Shutter:** [`docs/guides/04_jpeg_64_dct_and_visual_algorithms_from_scratch_in_numpy.md`](docs/guides/04_jpeg_64_dct_and_visual_algorithms_from_scratch_in_numpy.md) · **[Read on Dev.to](https://dev.to/yibai2175/jpeg-64-wave-2d-dct-prng-spectral-artifacts-and-180-degree-shutter-motion-blur-from-scratch-in-41om)**
 - **Article #6 — Elliptic Curve Group Law & Hofstadter Butterfly in Pure Python:** **[Read on Dev.to](https://dev.to/yibai2175/elliptic-curve-group-law-and-the-hofstadter-butterfly-fractal-spectrum-in-pure-python-39nn)**
 - **Article #7 — Physically Based Thin-Lens Bokeh & 5-Layer 2.5D Volumetric Parallax in NumPy:** **[Read on Dev.to](https://dev.to/yibai2175/physically-based-thin-lens-bokeh-and-5-layer-25d-volumetric-parallax-from-scratch-in-numpy-ln)**
 
 ---
 
-## New in `v1.1.0` — Two MIT Pure-NumPy `1920×1080` Teasers
+## New in `v1.2.0` — Two MIT Pure-NumPy `1920×1080` Teasers
+
+Both standalone scripts depend solely on `NumPy` + `Matplotlib` (**zero SciPy, zero TeXLive**), run cleanly with `python3 -W error::RuntimeWarning`, and save crisp `1920×1080` Dark Cinema PNGs directly to `previews/`.
+
+### 1. [`examples/fourier_epicycles_dft.py`](examples/fourier_epicycles_dft.py) — Fourier Epicycles & Complex DFT
+
+Pure-NumPy complex DFT of a uniformly arc-length-sampled closed 5-pointed star ($M = 256$, Parseval residual $2.20 \times 10^{-16}$), showing progressive epicycle reconstructions at **`N = 1, 4, 12, 32`**, the 5-fold harmonic amplitude spectrum $|c_k|$, and RMS error / Parseval energy convergence curves.
+
+![Fourier Epicycles DFT 1920x1080 Preview](https://raw.githubusercontent.com/yibai2175-ai/visual-algorithms-python/main/previews/fourier_epicycles_dft_1920x1080.png)
+
+### 2. [`examples/double_slit_wave_interference.py`](examples/double_slit_wave_interference.py) — Double-Slit Wave Interference
+
+2D coherent Huygens–Fresnel wavefield heatmap ($\lambda = 550\,\mathrm{nm}$, $d = 4.0\,\mu\mathrm{m}$, $a = 1.0\,\mu\mathrm{m}$, $L = 20.0\,\mu\mathrm{m}$, fringe pitch $\Delta y \approx 2.75\,\mu\mathrm{m}$), detector screen intensity $I(y)$ comparing **`V = 1.00`** vs. **`V = 0.25`** partial coherence and the incoherent envelope, plus stacked photographic fringe bands.
+
+![Double-Slit Wave Interference 1920x1080 Preview](https://raw.githubusercontent.com/yibai2175-ai/visual-algorithms-python/main/previews/double_slit_wave_interference_1920x1080.png)
+
+---
+
+## `v1.1.0` — Two MIT Pure-NumPy `1920×1080` Teasers
 
 Both scripts depend solely on `NumPy` + `Matplotlib` (**zero SciPy, zero TeXLive**) and run cleanly with `python3 -W error::RuntimeWarning`.
 
@@ -52,7 +71,11 @@ git clone https://github.com/yibai2175-ai/visual-algorithms-python
 cd visual-algorithms-python
 pip install -r requirements.txt
 
-# Render the new 1920x1080 Dark Cinema teasers (0 RuntimeWarnings)
+# Render the new v1.2.0 1920x1080 Dark Cinema teasers (0 RuntimeWarnings)
+python3 -W error::RuntimeWarning examples/fourier_epicycles_dft.py
+python3 -W error::RuntimeWarning examples/double_slit_wave_interference.py
+
+# Render the v1.1.0 1920x1080 Dark Cinema teasers
 python3 -W error::RuntimeWarning examples/04_thin_lens_bokeh_teaser.py
 python3 -W error::RuntimeWarning examples/05_neural_saddle_momentum_teaser.py
 
@@ -64,26 +87,26 @@ python3 examples/dct_8x8_wave_teaser.py --format mp4 --output dct_8x8_teaser.mp4
 
 ---
 
-## Production Suites, Free Starter Pack & All-Access Bundle
+## Production Suites, Free Starter `v3.0` & Mega-Bundle `v4.0`
 
 Watch the full **1080p Visual Algorithms Reels** on the **[Live Showcase](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)** before buying. Every Gumroad purchase includes instant automated ZIP delivery through the **[Order Claim Portal](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim)** (verify via Gumroad Sale ID + Checkout Email or License Key).
 
 | Offer | What You Get | Link |
 | :--- | :--- | :--- |
-| **Free STEM & MCP Starter Pack (`$0+`)** | Verified Google Colab sampler (DCT + Photonics + LaTeX linter), 2 MIT Python teasers & remote MCP quickstart — **Pay what you want (`$0+`)** | **[Download Free (`$0+`)](https://yibai4.gumroad.com/l/adsbb)** |
-| **Pack 03 — Visual Algorithms & Quantum Wave Python Suite** | **5 standalone broadcast-grade scripts + Interactive Google Colab `.ipynb` notebook** (`16:9` widescreen + `9:16` Shorts/Reels, Dark Neon Bloom & Paper Print themes, batch demo runner + PDF QuickStart):<br>1. **JPEG 64-Wave 2D DCT Basis & Calibration Synthesis**<br>2. **PRNG Spectral Lattice Artifacts** (RANDU Marsaglia hyperplanes vs. Xoshiro256** 2D FFT)<br>3. **24fps 180° Shutter Motion Blur Physics** vs. Stroboscopic Aliasing<br>4. **Quantum Superposition Bloch Sphere & Complex Phasor Wheels**<br>5. **5-Layer 2.5D Volumetric Parallax Depth Rig + Thin-Lens Bokeh**<br>— **$19 -> $14 with code `ALGO14`**, instant ZIP delivery via `/claim` | **[Get Pack 03 ($14 w/ `ALGO14`)](https://yibai4.gumroad.com/l/nvhfdx)** |
-| **All-Access STEM Creator Mega-Bundle (Packs 01–05)** | **Every Yibai Studio production kit + 4 runnable Google Colab `.ipynb` notebooks in one archive (58% off):**<br>• **Pack 01:** 5 STEM Physics & Math Python Scenes + Colab (`$19` w/ `EARLY19`)<br>• **Pack 02:** AI Physics Referee SymPy Cross-Audit Suite + Colab (`$24`)<br>• **Pack 03:** 5 Visual Algorithms & Quantum Wave Scripts + Colab (`$14` w/ `ALGO14`)<br>• **Pack 04:** 4 AP/IB/Olympiad Math & Physics LaTeX + Python Kits + Colab (`$14` w/ `CALC14`)<br>• **Pack 05:** Dual 72-Animation Ivory & Obsidian PPTX Motion Decks (`$9` w/ `DECK9`)<br>— **$59 -> $45 with code `BUNDLE45`**, instant ZIP delivery via `/claim` | **[Get All-Access Bundle ($45 w/ `BUNDLE45`)](https://yibai4.gumroad.com/l/hrtmnw)** |
-| **48h Custom Equation-Driven Animation** | Bespoke equation-verified 1080p visualization tailored to your channel, research talk, or course (`16:9` and/or `9:16`): **$79 Starter** (15s) / **$149 Lecture Cut** (30–45s) | **[Commission Custom Reel ($79 / $149)](https://yibai4.gumroad.com/l/kodakm)** |
+| **Free STEM & MCP Starter Pack `v3.0` (`$0+`)** | 6-scene verified Google Colab sampler (DCT + Photonics + LaTeX linter), MIT Python teasers & remote MCP quickstart — **Pay what you want (`$0+`)** | **[Download Free (`$0+`)](https://yibai4.gumroad.com/l/adsbb)** |
+| **Pack 03 `v2.0` — Visual Algorithms & Quantum Wave Python Suite** | **7 standalone broadcast-grade scripts + Interactive Google Colab `.ipynb` notebook** (`16:9` widescreen + `9:16` Shorts/Reels, Dark Neon Bloom & Paper Print themes, batch demo runner + PDF QuickStart):<br>1. **JPEG 64-Wave 2D DCT Basis & Calibration Synthesis**<br>2. **PRNG Spectral Lattice Artifacts** (RANDU Marsaglia hyperplanes vs. Xoshiro256** 2D FFT)<br>3. **24fps 180° Shutter Motion Blur Physics** vs. Stroboscopic Aliasing<br>4. **Quantum Superposition Bloch Sphere & Complex Phasor Wheels**<br>5. **5-Layer 2.5D Volumetric Parallax Depth Rig**<br>6. **Physically Based 7-Blade Thin-Lens Bokeh PSF & DoF**<br>7. **Neural Saddle Point Escape (SGD vs. Heavy-Ball vs. Nesterov AG)**<br>— **`$19 -> $14` with code `ALGO14`**, instant ZIP delivery via `/claim` | **[Get Pack 03 `v2.0` (`$14` w/ `ALGO14`)](https://yibai4.gumroad.com/l/nvhfdx)** |
+| **All-Access STEM Creator Mega-Bundle `v4.0` (Packs 01–05 all `v2.0`)** | **Every Yibai Studio production kit + 4 runnable Google Colab `.ipynb` notebooks in one archive:**<br>• **Pack 01 `v2.0`:** 8 Dual-Theme STEM Physics & Math Python Scenes + Colab (`$19` w/ `EARLY19`)<br>• **Pack 02 `v2.0`:** AI Physics Referee SymPy Cross-Audit Suite + Colab (`$24`)<br>• **Pack 03 `v2.0`:** 7 Visual Algorithms & Quantum Wave Scripts + Colab (`$14` w/ `ALGO14`)<br>• **Pack 04 `v2.0`:** 6 AP/IB/Olympiad Math & Physics LaTeX + Python Kits + Colab (`$14` w/ `CALC14`)<br>• **Pack 05 `v2.0`:** Dual 10-Slide Ivory & Obsidian PPTX Motion Decks (`232` native animations, `$9` w/ `DECK9`)<br>— **`$59 -> $45` with code `BUNDLE45`**, instant ZIP delivery via `/claim` | **[Get Mega-Bundle `v4.0` (`$45` w/ `BUNDLE45`)](https://yibai4.gumroad.com/l/hrtmnw)** |
+| **48h Custom Equation-Driven Animation** | Bespoke equation-verified 1080p visualization tailored to your channel, research talk, or course (`16:9` and/or `9:16`): **$79 Starter** (15s) / **$149 Lecture Cut** (30–45s) | **[Commission Custom Reel (`$79` / `$149`)](https://yibai4.gumroad.com/l/kodakm)** |
 
 ---
 
-## Companion Repositories & Portals
+## Companion Repositories (10 MIT Open-Source Repos) & Portals
 
-- **Physics & Math Animations + SymPy Audits:** [`yibai2175-ai/python-stem-physics-animations`](https://github.com/yibai2175-ai/python-stem-physics-animations) · [Zero-TeXLive Animation Guide (Dev.to)](https://dev.to/yibai2175/broadcast-grade-physics-animations-in-pure-python-without-texlive-bloom-computer-modern-32p7) · [SymPy Audit Guide (Dev.to)](https://dev.to/yibai2175/catching-llm-physics-hallucinations-with-sympy-symbolic-residuals-and-deterministic-latex-linting-3oaa)
-- **ActionBridge MCP Linter & OAuth 2.1 Migration:** [`yibai2175-ai/actionbridge-mcp`](https://github.com/yibai2175-ai/actionbridge-mcp) · [OAuth 2.1 MCP Guide (Dev.to)](https://dev.to/yibai2175/migrating-retired-custom-gpts-and-gemini-gems-to-oauth-21-remote-mcp-servers-and-byok-portals-2oc5)
+- **Physics & Math Animations:** [`python-stem-physics-animations`](https://github.com/yibai2175-ai/python-stem-physics-animations) · **SymPy Physics Verifier:** [`sympy-physics-verifier`](https://github.com/yibai2175-ai/sympy-physics-verifier) · **Deterministic LaTeX Referee:** [`physics-latex-referee`](https://github.com/yibai2175-ai/physics-latex-referee)
+- **ActionBridge MCP Ecosystem:** [`actionbridge-mcp`](https://github.com/yibai2175-ai/actionbridge-mcp) · [`openapi-to-mcp-ts`](https://github.com/yibai2175-ai/openapi-to-mcp-ts) · [`mcp-oauth21-starter`](https://github.com/yibai2175-ai/mcp-oauth21-starter) · [`mcp-rfc9728-probe`](https://github.com/yibai2175-ai/mcp-rfc9728-probe) · [`mcp-security-audit`](https://github.com/yibai2175-ai/mcp-security-audit) · [`custom-gpt-to-skill-md`](https://github.com/yibai2175-ai/custom-gpt-to-skill-md)
 - **SEO Guides Hub:** [Python Physics Animations](https://yibai2175-ai.github.io/python-physics-animations/) · [Physics LaTeX Checker](https://yibai2175-ai.github.io/physics-latex-checker/) · [Spring 2027 STEM Lecture Kit](https://yibai2175-ai.github.io/spring-2027-stem-lecture-kit/)
 - **All Engineering Deep-Dives on Dev.to:** https://dev.to/yibai2175
-- **Interactive 10-Model Sandbox & LaTeX Drift Linter:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
+- **Interactive 16-Model Sandbox (`v4.5`) & LaTeX Drift Linter:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
 - **1080p Production Reels:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase
 - **Self-Serve Order Claim & Custom Brief Portal:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim
 
