@@ -1,5 +1,8 @@
 # Visual Algorithms & Quantum Wave Python
 
+[![CI](https://github.com/yibai2175-ai/visual-algorithms-python/actions/workflows/ci.yml/badge.svg)](https://github.com/yibai2175-ai/visual-algorithms-python/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Pure-Python **computer graphics**, **signal processing**, **camera physics**, **optimization landscapes**, and **quantum wave** visualizers by **Yibai Studio** (`NumPy`, `Matplotlib`, `Pillow`, `FFmpeg`) — **zero SciPy / zero TeXLive / zero Manim installation required**.
 
 - **Interactive 16-Model Browser Lab (`v4.5`, 60fps + LaTeX Drift Linter):** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
@@ -10,6 +13,16 @@ Pure-Python **computer graphics**, **signal processing**, **camera physics**, **
 - **Ecosystem:** **Pack 03 `v2.0` (7 scenes, `ALGO14`)** · **16-model `/lab v4.5`** · **Free Starter `v3.0`** · **Mega-Bundle `v4.0` (`BUNDLE45`)** · **10 MIT repos**
 
 ![JPEG 64-Wave 2D DCT Preview](assets/jpeg_64_dct_preview.gif)
+
+---
+
+## Visual Preview & Case Study
+
+![JPEG 64-Wave 2D DCT, PRNG Spectral Artifacts, and Motion Blur in NumPy](https://yibai2175-ai.github.io/assets/devto/fig_5306173.png)
+
+![Physically Based Thin-Lens Bokeh and 5-Layer 2.5D Volumetric Parallax in NumPy](https://yibai2175-ai.github.io/assets/devto/fig_5331727.png)
+
+> **See this verification & visual pipeline in production:** [SymPy-Verified STEM Physics Explainer Reel Case Study](https://yibai2175-ai.github.io/case-studies/stem-physics-explainer-reel/)
 
 ---
 
