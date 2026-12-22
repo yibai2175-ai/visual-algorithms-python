@@ -200,9 +200,10 @@ Running it produces:
 
 ## Explore Live in Browser & Grab the Visual Algorithms Kit
 
-- **Interactive 8×8 DCT Basis Wave Explorer:** Scrub $k = 1 \to 64$ cosine basis waves live on an HTML5 canvas (with Dark Cinema ↔ Paper toggle and free PNG export) in the **[Interactive Lab (`/lab`)](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab)**.
+- **Interactive 8×8 DCT Basis Wave Explorer:** Scrub $k = 1 \to 64$ cosine basis waves live on an HTML5 canvas (with Dark Cinema ↔ Paper toggle and free PNG export) in the **[24-Model Interactive Lab (`/lab?model=dct`)](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab?model=dct)** · [`#lab-featured-strip`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip).
 - **Watch 1080p Broadcast Algorithm & Physics Reels:** **[Live Showcase (`/showcase`)](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)**.
 - **Open-Source Visual Algorithms Repository:** **[`github.com/yibai2175-ai/visual-algorithms-python`](https://github.com/yibai2175-ai/visual-algorithms-python)**.
-- **Pack 03 — Visual Algorithms & Motion Physics Python Kit ($14 with code `ALGO14`):** All 5 full 1080p (`16:9` + `9:16`, Dark & Paper) source scripts covering 8×8 2D DCT wave synthesis, PRNG 2D FFT spectral comparison, 180° shutter temporal motion blur, Bloch quantum phasors, and a 5-layer 2.5D volumetric parallax rig, available via the **[Yibai Studio Storefront](https://yibai4.gumroad.com)** and **[`/showcase`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)** (instant order download via `/claim`).
+- **Pack 03 `v4.0` — Visual Algorithms & Motion Physics Python Kit ($14 with code `ALGO14`):** Full 1080p (`16:9` + `9:16`, Dark & Paper) source scripts covering 8×8 2D DCT wave synthesis, PRNG 2D FFT spectral comparison, 180° shutter temporal motion blur, Bloch quantum phasors, and 2.5D volumetric parallax on **[Gumroad (`nvhfdx`)](https://yibai4.gumroad.com/l/nvhfdx)**.
+- **Bundle `v6.4 Master` (`438` entries, `$135 → $45 w/ BUNDLE45`):** All-access suite across Packs 01–05 `v4.0` & Pack 06 `v6.0` on **[Gumroad (`hrtmnw`)](https://yibai4.gumroad.com/l/hrtmnw)** and **[`/showcase`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)** (instant order download via `/claim`).
 
 Questions or custom technical animation requests for your CS channel or course? Contact **Yibai Studio** at `yibai2175@gmail.com`.
