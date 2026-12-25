@@ -5,9 +5,9 @@
 
 Pure-Python **signal processing**, **computer graphics**, **PRNG diagnostics**, **camera optics**, and **optimization** visualizers (`NumPy`, `Matplotlib`, `Pillow`, `FFmpeg`) — **zero SciPy, zero TeXLive, zero Manim required**.
 
-- **Interactive 24-Model Browser Lab (`/lab`):** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip) *(60fps Canvas, `#lab-featured-strip` & `?model=` permalinks, Dark Cinema / Lecture Paper toggle, one-click LaTeX equation copy, 1080p PNG/WebM export)*
-- **28/28 Free Browser Tools (Zero Backend):** [EN `/tools/`](https://yibai2175-ai.github.io/tools/) · [&#26085;&#26412;&#35486; `/jp/tools/`](https://yibai2175-ai.github.io/jp/tools/)
-- **Live MCP Playground (`19` `/mcp` tools):** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground)
+- **Interactive 24-Model Browser Lab (`/lab v6.5`):** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip) *(60fps Canvas, `#lab-featured-strip` & `?model=` permalinks, Dark Cinema / Lecture Paper toggle, one-click LaTeX equation copy, 1080p PNG/WebM export)*
+- **30/30 EN/JP Free Browser Tools (`60` localized pages, `135` sitemap routes, `60/60` reciprocal `hreflang`):** [EN `/tools/`](https://yibai2175-ai.github.io/tools/) · [&#26085;&#26412;&#35486; `/jp/tools/`](https://yibai2175-ai.github.io/jp/tools/)
+- **Live MCP Playground (`actionbridge-mcp` `v2.2.0` — `22` live read-only `/mcp` tools, `44` presets + 1-click Markdown Audit Report + shareable `?tool=&preset=&autorun=1` deep links):** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground) · [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.yibai2175-ai/actionbridge-mcp)
 - **1080p Video Showcase:** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)
 - **Self-Serve Order Claim Portal:** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim)
 
@@ -137,18 +137,18 @@ python3 -W error::RuntimeWarning examples/05_neural_saddle_momentum_teaser.py --
 
 ---
 
-## Live 24-Model `/lab`, Free Tools & Optional Production Kits
+## Live 24-Model `/lab v6.5`, Free Tools & Optional Production Kits
 
-All examples above are MIT-licensed and free forever. If you want the full interactive lab, free browser calculators, or broadcast-ready `16:9` + `9:16` source suites:
+All examples above are MIT-licensed and free forever. If you want the full interactive lab, free browser calculators, or production `16:9` + `9:16` source suites:
 
 | Resource | Details | Link |
 | :--- | :--- | :--- |
-| **Interactive Lab `/lab`** | 24 real-time 60fps browser models (`#lab-featured-strip` & `?model=` permalinks: DCT, Fourier, double-slit, Lorenz, Foucault Coriolis, D2Q9 Karman vortex, Ising, QHO, tunneling, Schwarzschild lensing), Dark Cinema / Lecture Paper toggle, one-click LaTeX equation copy & 1080p PNG/WebM export | **[Open `/lab#lab-featured-strip`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip)** |
-| **28/28 Free Browser Tools** | Zero-backend EN/JP utilities (Fresnel & QHO calculator, SymPy cheatsheet, LaTeX checkers, MCP config & middleware generators) + **`19` live `/mcp` tools** | **[EN `/tools/`](https://yibai2175-ai.github.io/tools/)** · **[&#26085;&#26412;&#35486;](https://yibai2175-ai.github.io/jp/tools/)** · **[`/playground`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground)** |
+| **Interactive Lab `/lab v6.5`** | 24 real-time 60fps browser models (`#lab-featured-strip` & `?model=` permalinks: DCT, Fourier, double-slit, Lorenz, Foucault Coriolis, D2Q9 Karman vortex, Ising, QHO, tunneling, Schwarzschild lensing), Dark Cinema / Lecture Paper toggle, one-click LaTeX equation copy & 1080p PNG/WebM export | **[Open `/lab#lab-featured-strip`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip)** |
+| **`30/30` EN/JP Free Browser Tools & `/playground` (`actionbridge-mcp` `v2.2.0`)** | `60` localized pages (`135` sitemap routes, `60/60` reciprocal `hreflang`: Fresnel & QHO calculator, SymPy cheatsheet, LaTeX checkers, MCP config & middleware generators) + **`22` live read-only `/mcp` tools** (`44` presets + 1-click Markdown Audit Report + shareable `?tool=&preset=&autorun=1` deep links) | **[EN `/tools/`](https://yibai2175-ai.github.io/tools/)** · **[&#26085;&#26412;&#35486;](https://yibai2175-ai.github.io/jp/tools/)** · **[`/playground`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground)** · **[Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.yibai2175-ai/actionbridge-mcp)** |
 | **Free STEM & MCP Starter Pack (`$0+`)** | Verified Google Colab sampler, MIT teasers & quickstart (`$0+` PWYW) | **[Download Free](https://yibai4.gumroad.com/l/adsbb)** |
 | **Pack 03 `v4.0` — Visual Algorithms Suite** | 7 standalone `16:9` + `9:16` scripts + Colab `.ipynb` covering **64-wave 2D DCT**, **RANDU vs. `Xoshiro256**` 2D FFT**, **180° shutter motion blur**, **Bloch phasors**, **2.5D parallax**, **7-blade bokeh PSF**, and **neural saddle escape** (`$19` / **`$14` w/ `ALGO14`**) | **[Get Pack 03 `v4.0`](https://yibai4.gumroad.com/l/nvhfdx)** |
 | **Pack 04 `v4.0` — AP/IB/Olympiad Math & Physics Kit** | 6 Spring 2027 `.tex` workbooks, compiled PDFs, rubrics & Python sims (`$19` / **`$14` w/ `CALC14`**) | **[Get Pack 04 `v4.0`](https://yibai4.gumroad.com/l/evgdqu)** |
-| **Bundle `v6.4 Master`** | `438` entries — Packs 01–05 `v4.0` + Pack 06 `v6.0` combined (all STEM visual/SymPy/LaTeX/PPTX suites + MCP templates) — **`$135 → $45 w/ BUNDLE45`** | **[Get Bundle `v6.4 Master`](https://yibai4.gumroad.com/l/hrtmnw)** |
+| **Mega-Bundle `v6.4 Master`** | `438` entries — Packs 01–05 `v4.0` + Pack 06 `v6.0` combined (all STEM visual/SymPy/LaTeX/PPTX suites + MCP templates) — **`$135 → $45 w/ BUNDLE45`** (`67% OFF`, reg. `$59`) | **[Get Mega-Bundle `v6.4 Master`](https://yibai4.gumroad.com/l/hrtmnw)** |
 
 > **See the pipeline in context:** [SymPy-Verified STEM Physics Explainer Reel Case Study](https://yibai2175-ai.github.io/case-studies/stem-physics-explainer-reel/) · [Live 1080p Showcase](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase) · [Self-Serve Order Claim Portal](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim)
 
