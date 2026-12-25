@@ -349,7 +349,7 @@ def render_preview(output_path: Path, m_samples: int = 256) -> dict[str, float]:
     # --- Footer Strip ---
     fig.text(
         0.042, 0.030,
-        "Live 16-Model Lab v4.5: /lab?model=fourier_epicycles   |   Pack 03 v2.0 (7 Scenes, ALGO14): yibai4.gumroad.com/l/nvhfdx",
+        "Live 24-Model Lab v6.5: /lab?model=fourier_epicycles   |   Pack 03 v2.0 (7 Scenes, ALGO14): yibai4.gumroad.com/l/nvhfdx",
         fontsize=9.4, color=TEXT_MUTED,
     )
     fig.text(

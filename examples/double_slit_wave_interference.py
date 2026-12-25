@@ -324,7 +324,7 @@ def render_preview(output_path: Path) -> dict[str, float]:
     # --- Footer Strip ---
     fig.text(
         0.055, 0.030,
-        "Live 16-Model Lab v4.5: /lab?model=wave_interference   |   Mega-Bundle v4.0 (BUNDLE45): yibai4.gumroad.com/l/hrtmnw",
+        "Live 24-Model Lab v6.5: /lab?model=wave_interference   |   All-Access Bundle v5.0 (BUNDLE45): yibai4.gumroad.com/l/hrtmnw",
         fontsize=9.4, color=TEXT_MUTED,
     )
     fig.text(
